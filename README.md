@@ -1,6 +1,6 @@
-# Advocata demo
+# Advocata PoC
 
-AI workspace for law firm staff. Demo build with sample data. No API keys, no internet needed. Font: Calibri (falls back to Arial).
+AI workspace for law firm staff. Demo build with sample data. No API keys, no internet needed. 
 
     pip install -r requirements.txt
     streamlit run app.py
